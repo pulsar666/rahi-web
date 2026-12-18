@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
+import StoreReferrer from "@/components/StoreReferrer";
 
 const SITE = "https://drivewithrahi.com";
 
@@ -66,7 +67,10 @@ export default function RootLayout({
           crossOrigin="anonymous"
         />
       </head>
-      <body>{children}</body>
+      <body>
+        {children}
+        <StoreReferrer />
+      </body>
     </html>
   );
 }
