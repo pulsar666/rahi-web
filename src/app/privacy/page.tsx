@@ -40,7 +40,7 @@ export default function Privacy() {
         <div className={styles.heroInner}>
           <p className={styles.eyebrow}>Your data, explained plainly</p>
           <h1><span>Privacy</span> <span>Policy</span></h1>
-          <p className={styles.updated}>Last updated: 27 September 2026</p>
+          <p className={styles.updated}>Last updated: 26 December 2026</p>
           <p className={styles.intro}>
             Rahi turns your phone&apos;s motion and location sensors into a
             personal driving score and coaching, on Android and iPhone. This
@@ -126,9 +126,8 @@ export default function Privacy() {
                 message, a short technical stack trace, app version and build,
                 and device model and Android or iOS version. They do not contain
                 GPS coordinates, your route, sensor readings, video, email, or
-                password. Crash reports are on by default (off until you opt in
-                if you are in the EU, EEA, or UK); you can turn them off in
-                Settings → Privacy.
+                password. Crash reports are on by default; you can turn them off
+                in Settings → Privacy.
               </li>
               <li>
                 <strong>Anonymous usage statistics</strong> — aggregate screen
@@ -156,8 +155,8 @@ export default function Privacy() {
             <p>
               Rahi works anonymously by default. If you choose to back up your
               account so you can recover trips after reinstalling or switching
-              phones, you can sign in with Google, with Apple (on iPhone), or
-              with an email address and password. With Google or Apple we
+              phones, you can sign in with Google, with Apple, or with an
+              email address and password. With Google or Apple we
               receive your email address (with Apple, this can be a private
               relay address) and your name if you share it; with Google, also
               a link to your profile picture. We never receive your Google or
@@ -270,10 +269,14 @@ export default function Privacy() {
               detected, road and place names along the route, time of day and
               weather, your vehicle&apos;s nickname, and how often you have
               driven that route before. It never receives your name, email,
-              account ID, raw GPS trace, or video. On iPhone, Rahi asks your
-              permission before the first upload, and you can turn it off at
-              any time in Settings → Privacy (&ldquo;Cloud scoring &amp; AI
-              coaching&rdquo;); trips then stay on your phone.
+              account ID, raw GPS trace, or video. When you first open Rahi it
+              asks whether you want AI coaching. If you choose &ldquo;No
+              thanks&rdquo;, nothing about your drives is sent to OpenAI: your
+              trips are still uploaded, scored and shown with their moments,
+              just without the written coaching and the weekly story. You can
+              change your answer at any time in Settings → Privacy
+              (&ldquo;AI coaching&rdquo;); the change applies to drives from
+              then on.
             </p>
             <p>We also rely on these service providers:</p>
             <ul>
@@ -354,7 +357,7 @@ export default function Privacy() {
               <li><strong>Access</strong> the personal data we hold about you.</li>
               <li><strong>Correct</strong> inaccurate data.</li>
               <li><strong>Delete</strong> data using in-app trip or account deletion, or by contacting us.</li>
-              <li><strong>Withdraw consent</strong> by turning off uploads in Settings → Privacy (iPhone, and Android in the EU, EEA, or UK), or by deleting your account and uninstalling Rahi.</li>
+              <li><strong>Withdraw consent</strong> to AI coaching by turning off &ldquo;AI coaching&rdquo; in Settings → Privacy, or to all processing by deleting your account and uninstalling Rahi.</li>
             </ul>
             <h3>Deleting your account</h3>
             <p>
@@ -362,9 +365,8 @@ export default function Privacy() {
               data</strong>. This permanently deletes your account, trips,
               scores, coaching, raw sensor archives, garage, and feedback, and
               erases the link between your trips and the shared hazard map
-              (the anonymous road statistics stay). On iPhone it also clears
-              the trips stored on the phone; on Android, delete trips in the
-              app or uninstall Rahi to remove trip video from the phone. If
+              (the anonymous road statistics stay). It also clears the trips
+              stored on the phone, including their video. If
               you no longer have the app, email privacy@drivewithrahi.com from
               your account&apos;s email address and we will delete it for you.
             </p>
