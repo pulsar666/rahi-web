@@ -40,7 +40,7 @@ export default function Privacy() {
         <div className={styles.heroInner}>
           <p className={styles.eyebrow}>Your data, explained plainly</p>
           <h1><span>Privacy</span> <span>Policy</span></h1>
-          <p className={styles.updated}>Last updated: 21 December 2026</p>
+          <p className={styles.updated}>Last updated: 26 December 2026</p>
           <p className={styles.intro}>
             Rahi turns your phone&apos;s motion and location sensors into a
             personal driving score and coaching, on Android and iPhone. This
